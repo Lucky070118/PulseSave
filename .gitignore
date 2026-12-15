@@ -1,0 +1,20 @@
+# Save files & private console keys (NEVER commit these!)
+*.dat
+*.dat_decrypted
+*.bak
+*.bin
+KV.bin
+
+# Build & IDE temporary files
+release/
+switch/build/
+switch/*.elf
+switch/*.nacp
+switch/*.nro
+switch/*.map
+*.zip
+*.pdb
+*.user
+obj/
+bin/
+.vs/
